@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About — Avi Mondal</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header class="header page-header">
+		<nav aria-label="Primary">
+			<a href="index.html" class="logo" aria-label="Avi home"><img src="images/logo.png" id="logo" alt="Avi logo"></a>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html" class="active">About</a></li>
+				<li><a href="skills.html">Skills</a></li>
+				<li><a href="projects.html">Projects</a></li>
+				<li><a href="publications.html">Publications</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+			<button class="toggle-btn" id="btn" type="button"><span id="btnText">Dark</span><img src="images/moon.png" id="btnIcon" alt="Theme icon"></button>
+		</nav>
+	</header>
+
+	<main>
+		<section class="section about-hero">
+			<div class="about-geo" aria-hidden="true"></div>
+			<div class="about-top">
+				<span class="badge">Hello World !</span>
+				<span class="pill">⭐ I'm Avi Mondal ⭐</span>
+			</div>
+			<h1 class="about-title">Bridging Dreams with<br>Machine Learning</h1>
+			<p class="about-lead">Aspiring Machine Learning Engineer and Data Science enthusiast currently in the third year of my bachelor's degree. I'm passionate about harnessing data to solve real-world problems, and I'm building my skills in algorithms, statistical analysis, and predictive modeling. With a foundation in programming and a curiosity for how data-driven insights shape industries, I'm excited to deepen my knowledge in ML and AI to create impactful, scalable solutions. Always eager to learn and collaborate on projects that push the boundaries of technology.</p>
+			<ul class="about-list">
+				<li class="item"><span class="check" aria-hidden="true"></span><span>Artificial Intelligence</span></li>
+				<li class="item"><span class="check" aria-hidden="true"></span><span>Machine Learning</span></li>
+				<li class="item"><span class="check" aria-hidden="true"></span><span>Data Science</span></li>
+			</ul>
+		</section>
+	</main>
+
+	<div class="nav-arrows">
+		<a class="nav-arrow prev" href="index.html" aria-label="Previous page">‹</a>
+		<a class="nav-arrow next" href="skills.html" aria-label="Next page">›</a>
+	</div>
+
+	<footer class="footer">
+		<p>© <span id="year"></span> Avi Mondal. All rights reserved.</p>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+	<script src="app.js"></script>
+</body>
+</html>
+

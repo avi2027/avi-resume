@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Projects — Avi Mondal</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header class="header page-header">
+		<nav aria-label="Primary">
+			<a href="index.html" class="logo" aria-label="Avi home"><img src="images/logo.png" id="logo" alt="Avi logo"></a>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="skills.html">Skills</a></li>
+				<li><a href="projects.html" class="active">Projects</a></li>
+				<li><a href="publications.html">Publications</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+			<button class="toggle-btn" id="btn" type="button"><span id="btnText">Dark</span><img src="images/moon.png" id="btnIcon" alt="Theme icon"></button>
+		</nav>
+	</header>
+
+	<main>
+		<section class="section projects-hero">
+			<div class="projects-waves" aria-hidden="true"></div>
+			<h2>Projects</h2>
+			<div class="cards">
+				<article class="card project-card">
+					<h3>Differentiate Human-Written and AI-Generated Essays Using BERT and ML</h3>
+					<ul class="project-points">
+						<li>Preprocessed 252 essays with tokenization, stemming, and contextual embedding extraction from BERT.</li>
+						<li>Focused on ethical AI use for academic integrity and journalistic transparency by detecting misuse of LLMs such as ChatGPT and GPT-4.</li>
+					</ul>
+                    <div class="tags project-tools">
+                        <li>BERT</li><li>NLP</li><li>Python</li><li>ML algorithms</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Matplotlib</li><li>Jupyter Notebook</li><li>Git/GitHub</li>
+                    </div>
+				</article>
+
+				<article class="card project-card">
+					<h3>Bangladesh Rainfall Prediction with Machine Learning</h3>
+					<ul class="project-points">
+						<li>Built a predictive model to forecast rainfall patterns using ML algorithms.</li>
+						<li>Performed feature engineering, visualizations, and hyperparameter tuning to improve performance.</li>
+					</ul>
+					<div class="tags project-tools">
+						<li>Jupyter Notebook</li><li>Python</li><li>ML algorithm</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Git/GitHub</li>
+					</div>
+				</article>
+
+				<article class="card project-card">
+					<h3>Detecting Malaria from Microscopic Blood Smear Images (DL & CNN)</h3>
+					<ul class="project-points">
+						<li>Developed a CNN model to classify malaria-infected vs. uninfected cells from 8K+ images.</li>
+						<li>Aimed to support automated diagnosis of malaria in low-resource healthcare settings.</li>
+					</ul>
+					<div class="tags project-tools">
+						<li>Jupyter Notebook</li><li>Pandas</li><li>CNN</li><li>TensorFlow</li><li>Keras</li><li>Scikit-Learn</li><li>Git/GitHub</li>
+					</div>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<div class="nav-arrows">
+		<a class="nav-arrow prev" href="skills.html" aria-label="Previous page">‹</a>
+		<a class="nav-arrow next" href="publications.html" aria-label="Next page">›</a>
+	</div>
+
+	<footer class="footer">
+		<p>© <span id="year"></span> Avi Mondal. All rights reserved.</p>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+	<script src="app.js"></script>
+</body>
+</html>
+

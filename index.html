@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Avi Mondal — AI/ML Engineer portfolio showcasing projects in machine learning, deep learning, NLP, and data science.">
+	<meta name="theme-color" content="#4864ff">
+	<title>Avi-Mondal</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header class="header" id="home">
+		<nav aria-label="Primary">
+			<a href="index.html" class="logo" aria-label="Avi home"><img src="images/logo.png" id="logo" alt="Avi logo"></a>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="skills.html">Skills</a></li>
+				<li><a href="projects.html">Projects</a></li>
+				<li><a href="publications.html">Publications</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+
+			<button class="toggle-btn" id="btn" type="button" aria-live="polite" aria-label="Toggle dark mode">
+				<span id="btnText">Dark</span>
+				<img src="images/moon.png" id="btnIcon" alt="Theme icon">
+			</button>
+		</nav>
+
+		<div class="content">
+			<h1>Hi, I'm <span class="avi type-me" id="typewriter">Avi Mondal</span></h1>
+			<p>AI/ML Engineer focused on building reliable machine learning systems — from data pipelines and model training to deployment and monitoring. Passionate about NLP, computer vision, and MLOps.</p>
+			<div class="cta">
+				<a href="#projects" id="view-work">View Work</a>
+				<a href="mailto: avim7683@gmail.com" id="hire">Hire Me</a>
+			</div>
+		</div>
+
+		<div class="image-box" aria-hidden="true">
+			<img src="images/me.png" alt="Avi portrait">
+			<div class="pattern">
+				<img src="images/background.png" alt="">
+				<img src="images/background.png" alt="">
+			</div>
+		</div>
+	</header>
+
+	<!-- Home is a clean hero-only page -->
+
+	<div class="nav-arrows">
+		<a class="nav-arrow prev" href="contact.html" aria-label="Previous page">‹</a>
+		<a class="nav-arrow next" href="about.html" aria-label="Next page">›</a>
+	</div>
+
+	<footer class="footer">
+		<p>© <span id="year"></span> Avi Mondal. All rights reserved.</p>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+	<script src="app.js"></script>
+</body>
+</html>
